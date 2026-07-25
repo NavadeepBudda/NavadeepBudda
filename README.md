@@ -11,6 +11,9 @@ Computer vision that measures dining hall plate waste, then suggests dishes stud
 **[plotai](https://github.com/NavadeepBudda/plotai)** ([live](https://useplotai.com/))
 Weather-aware watering plans for gardens and fields, turning field area, evapotranspiration, and crop coefficients into liters per cycle. First place, 2024 Congressional App Challenge (GA-06).
 
+**[sarcbench](https://github.com/NavadeepBudda/sarcbench)** ([live](https://sarcbench.com/))
+Tests whether language models understand sarcasm, speaker intent, and context. Includes a 175-question dataset, reproducible OpenRouter evaluator, and public leaderboard.
+
 **[lucid](https://github.com/amukker15/AI-ATL-Hackathon)**
 Predicts driver drowsiness 30 to 120 seconds out from eye closure, yawn rate, and head pose. Best Use of Snowflake at AI ATL.
 
