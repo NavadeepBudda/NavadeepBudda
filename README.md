@@ -5,6 +5,9 @@ CS at Georgia Tech.
 **[microbe-relay](https://github.com/NavadeepBudda/microbe-relay)** ([live](https://microberelay.com))
 Interactive lesson on how ocean microbes cycle nitrogen. Built at Penn's Sun Lab, now used in a Penn course.
 
+**[bacillus-transferase-analysis](https://github.com/NavadeepBudda/bacillus-transferase-analysis)**  
+Automates protein sequence comparisons to study how bacterial enzymes recognize different sugars. Built with Python and Biopython at UGA's Bar-Peled Lab.
+
 **[waste2taste-api](https://github.com/NavadeepBudda/waste2taste-api)**
 Computer vision that measures dining hall plate waste, then suggests dishes students would actually finish. Best Use of Snowflake at HackGT 12.
 
