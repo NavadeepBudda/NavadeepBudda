@@ -1,6 +1,6 @@
 ## Navadeep Budda
 
-CS at Georgia Tech.
+CS at Georgia Tech. See my work at [navadeepbudda.com](https://navadeepbudda.com).
 
 **[microbe-relay](https://github.com/NavadeepBudda/microbe-relay)** ([live](https://microberelay.com))
 Interactive lesson on how ocean microbes cycle nitrogen. Built at Penn's Sun Lab, now used in a Penn course.
